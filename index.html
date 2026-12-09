@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Адвокат Таужанов Мадияр, Астана. Юридическая помощь по уголовным, административным, гражданским и другим делам.">
+  <title>Таужанов Мадияр — адвокат | Астана</title>
+
+  <style>
+    :root {
+      --bg: #101820;
+      --panel: #18232e;
+      --text: #f4f2ed;
+      --muted: #b8c0c7;
+      --gold: #c9a96e;
+      --line: #2c3945;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      background: rgba(16, 24, 32, 0.96);
+    }
+
+    .header-inner {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .brand {
+      font-family: Georgia, serif;
+      font-size: 20px;
+      letter-spacing: 1px;
+    }
+
+    .brand span {
+      display: block;
+      color: var(--gold);
+      font-family: Arial, sans-serif;
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      padding: 85px 0;
+      background:
+        radial-gradient(circle at 80% 20%, #263746 0, transparent 38%),
+        var(--bg);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 65px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 12px;
+      margin-bottom: 22px;
+    }
+
+    h1, h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: normal;
+      line-height: 1.15;
+    }
+
+    h1 {
+      font-size: clamp(40px, 6vw, 66px);
+      margin-bottom: 24px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 18px;
+      max-width: 570px;
+      margin-bottom: 30px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 14px 23px;
+      background: var(--gold);
+      color: #101820;
+      font-weight: bold;
+      border: 0;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .button:hover {
+      background: #dfc28a;
+      transform: translateY(-2px);
+    }
+
+    .portrait-wrap {
+      position: relative;
+      max-width: 430px;
+      justify-self: end;
+    }
+
+    .portrait-wrap::before {
+      content: "";
+      position: absolute;
+      inset: 18px -18px -18px 18px;
+      border: 1px solid var(--gold);
+      z-index: 0;
+    }
+
+    .portrait {
+      display: block;
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-height: 560px;
+      object-fit: cover;
+      object-position: center;
+      filter: saturate(0.8);
+    }
+
+    section {
+      padding: 78px 0;
+    }
+
+    .section-heading {
+      max-width: 720px;
+      margin-bottom: 38px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(32px, 4vw, 46px);
+      margin-bottom: 17px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.7fr 1.3fr;
+      gap: 50px;
+    }
+
+    .experience {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      padding: 30px;
+    }
+
+    .experience strong {
+      display: block;
+      color: var(--gold);
+      font-family: Georgia, serif;
+      font-size: 42px;
+      font-weight: normal;
+    }
+
+    .experience span {
+      color: var(--muted);
+    }
+
+    .about-text p {
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .services-section {
+      background: #141e28;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .service {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      padding: 25px;
+      min-height: 145px;
+    }
+
+    .service h3 {
+      color: var(--text);
+      font-size: 17px;
+      font-weight: normal;
+      margin-bottom: 10px;
+    }
+
+    .service p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 45px;
+    }
+
+    .contact-details {
+      color: var(--muted);
+    }
+
+    .contact-details p {
+      margin: 14px 0;
+    }
+
+    .contact-details strong {
+      color: var(--text);
+    }
+
+    .contact-form {
+      display: grid;
+      gap: 13px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 14px;
+      background: var(--panel);
+      color: var(--text);
+      border: 1px solid var(--line);
+      font: inherit;
+      outline: none;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: var(--gold);
+    }
+
+    .contact-form textarea {
+      min-height: 125px;
+      resize: vertical;
+    }
+
+    .form-note {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    footer {
+      padding: 25px 0;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    @media (max-width: 800px) {
+      .header-inner {
+        padding: 18px 0;
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .hero-grid,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .portrait-wrap {
+        justify-self: start;
+        width: min(100%, 420px);
+        margin: 10px 0 0 8px;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      section {
+        padding: 58px 0;
+      }
+    }
+
+    @media (max-width: 520px) {
+      nav {
+        gap: 14px;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 60px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        ТАУЖАНОВ МАДИЯР
+        <span>Адвокат · Астана</span>
+      </a>
+
+      <nav>
+        <a href="#about">Об адвокате</a>
+        <a href="#services">Практика</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Юридическая помощь</div>
+          <h1>Защита ваших прав и законных интересов</h1>
+          <p>
+            Адвокат Таужанов Мадияр. Юридическая помощь по различным
+            категориям дел, консультации и сопровождение в рамках закона.
+          </p>
+          <a class="button" href="#contact">Связаться с адвокатом</a>
+        </div>
+
+        <div class="portrait-wrap">
+          <img class="portrait" src="madiyar.jpg" alt="Адвокат Таужанов Мадияр">
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Профессиональная деятельность</div>
+          <h2>Об адвокате</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="experience">
+            <strong>10 лет</strong>
+            <span>опыта адвокатской деятельности</span>
+          </div>
+
+          <div class="about-text">
+            <p>
+              Таужанов Мадияр — частный адвокат в городе Астана.
+              Оказывает юридическую помощь по уголовным, административным,
+              гражданским и другим правовым вопросам.
+            </p>
+            <p>
+              Каждая ситуация рассматривается индивидуально. Возможные
+              варианты действий, порядок работы и условия оказания услуг
+              обсуждаются на консультации.
+            </p>
+            <p>
+              <strong>Регистрационный номер:</strong> 22012134
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Направления практики</div>
+          <h2>Юридические услуги</h2>
+          <p>
+            Перечень направлений, по которым можно обратиться за консультацией
+            и юридической помощью.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service">
+            <h3>Уголовные дела</h3>
+            <p>Защита и юридическая помощь в рамках уголовного процесса.</p>
+          </article>
+
+          <article class="service">
+            <h3>Административное судопроизводство (АППК)</h3>
+            <p>Помощь по административным спорам и вопросам судопроизводства.</p>
+          </article>
+
+          <article class="service">
+            <h3>Антикоррупционные дела</h3>
+            <p>Юридическая помощь по вопросам антикоррупционного законодательства.</p>
+          </article>
+
+          <article class="service">
+            <h3>Гражданские споры</h3>
+            <p>Консультации и сопровождение гражданско-правовых споров.</p>
+          </article>
+
+          <article class="service">
+            <h3>Договорное право</h3>
+            <p>Правовая оценка договоров и помощь по договорным вопросам.</p>
+          </article>
+
+          <article class="service">
+            <h3>Жилищные споры</h3>
+            <p>Юридическая помощь по вопросам жилья и недвижимости.</p>
+          </article>
+
+          <article class="service">
+            <h3>Защита бизнеса</h3>
+            <p>Правовая поддержка предпринимателей и организаций.</p>
+          </article>
+
+          <article class="service">
+            <h3>Исполнительное производство</h3>
+            <p>Консультации по вопросам исполнения судебных актов.</p>
+          </article>
+
+          <article class="service">
+            <h3>Корпоративное право</h3>
+            <p>Юридические вопросы деятельности компаний и их участников.</p>
+          </article>
+
+          <article class="service">
+            <h3>Налоговые споры</h3>
+            <p>Помощь по вопросам налоговых обязательств и споров.</p>
+          </article>
+
+          <article class="service">
+            <h3>Наследственные споры</h3>
+            <p>Юридическая помощь по наследственным вопросам.</p>
+          </article>
+
+          <article class="service">
+            <h3>Семейные споры</h3>
+            <p>Консультации по семейно-правовым вопросам.</p>
+          </article>
+
+          <article class="service">
+            <h3>Экономические и предпринимательские споры</h3>
+            <p>Помощь по спорам, связанным с экономической и предпринимательской деятельностью.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Обратная связь</div>
+          <h2>Связаться с адвокатом</h2>
+          <p>Стоимость услуг определяется по договорённости.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-details">
+            <p><strong>Адвокат:</strong> Таужанов Мадияр</p>
+            <p><strong>Город:</strong> Астана</p>
+            <p><strong>Телефон:</strong> <a href="tel:+77015552597">+7 701 555 25 97</a></p>
+            <p><strong>WhatsApp:</strong> <a href="https://wa.me/77015552597" target="_blank" rel="noopener">Написать в WhatsApp</a></p>
+            <p><strong>Email:</strong> <a href="mailto:barlexgp@gmail.com">barlexgp@gmail.com</a></p>
+            <p><strong>Стоимость:</strong> по договорённости</p>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <input id="clientName" type="text" placeholder="Ваше имя" required>
+            <input id="clientPhone" type="tel" placeholder="Ваш номер телефона" required>
+            <textarea id="clientMessage" placeholder="Кратко опишите вопрос" required></textarea>
+            <button class="button" type="submit">Отправить в WhatsApp</button>
+            <p class="form-note">
+              Форма откроет WhatsApp с подготовленным сообщением. Ничего не отправляется автоматически.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Таужанов Мадияр</span>
+      <span>Адвокат · Астана</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    document.getElementById("contactForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      const name = document.getElementById("clientName").value.trim();
+      const phone = document.getElementById("clientPhone").value.trim();
+      const message = document.getElementById("clientMessage").value.trim();
+
+      const text =
+        "Здравствуйте! Меня зовут " + name +
+        ". Мой номер телефона: " + phone +
+        ". Мой вопрос: " + message;
+
+      const whatsappUrl =
+        "https://wa.me/77015552597?text=" + encodeURIComponent(text);
+
+      window.open(whatsappUrl, "_blank");
+    });
+  </script>
+</body>
+</html>
